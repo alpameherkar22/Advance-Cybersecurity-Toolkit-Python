@@ -1,0 +1,19 @@
+{
+    "target": "https://httpbin.org",
+    "timestamp": "2026-11-16T18:17:57.781599",
+    "status_code": 200,
+    "score": 16,
+    "grade": "F (Weak / Misconfigured)",
+    "present_headers": {
+        "X-Content-Type-Options": "nosniff"
+    },
+    "missing_headers": [
+        "Strict-Transport-Security",
+        "Content-Security-Policy",
+        "X-Frame-Options",
+        "Referrer-Policy",
+        "Permission Policy"
+    ],
+    "leaky_headers": {},
+    "cookies_secure": true
+}

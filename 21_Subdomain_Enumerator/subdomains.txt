@@ -1,0 +1,10 @@
+www
+mail
+remote
+blog
+dev
+admin
+api
+test
+shop
+vpn

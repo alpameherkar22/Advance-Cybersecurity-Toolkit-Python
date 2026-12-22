@@ -1,0 +1,21 @@
+{
+    "target": "https://securityheaders.com",
+    "timestamp": "2026-11-16T18:18:35.224396",
+    "status_code": 403,
+    "score": 66,
+    "grade": "B (Moderate)",
+    "present_headers": {
+        "Content-Security-Policy": "default-src 'none'; script-src 'nonce-0EOtSpO96tBMmyqFDnWaOG' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "same-origin"
+    },
+    "missing_headers": [
+        "Strict-Transport-Security",
+        "Permission Policy"
+    ],
+    "leaky_headers": {
+        "Server": "cloudflare"
+    },
+    "cookies_secure": true
+}

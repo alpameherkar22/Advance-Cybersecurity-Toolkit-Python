@@ -1,0 +1,16 @@
+{
+    "created_at": "2026-11-26T12:05:46.135580+00:00",
+    "target_dir": "C:\\Users\\Alpa Meherkar\\Desktop\\Advance-Cybersecurity-Toolkit-Python\\25_File_Integrity_Monitor\\test_watch",
+    "files": {
+        "sample.txt": {
+            "sha256": "2f62237292ad80c7bdd2159bbfcd68c0042828438302e2909bb3fda1abeeca71",
+            "size": 24,
+            "mtime": 1795693646.5992987
+        },
+        "sample3.txt": {
+            "sha256": "3fe480f63c99d607bb3af79ecf202f2a089a381959847b97c760ba418b4b59a2",
+            "size": 22,
+            "mtime": 1795693702.2628553
+        }
+    }
+}

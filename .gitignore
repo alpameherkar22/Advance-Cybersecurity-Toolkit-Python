@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / IDEs
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Runtime triage & local logs
+29_IR_Triage/triage_output/
+logs/toolkit_audit
+*.log
+
+# OS metadata
+Thumbs.db
+desktop.ini
